@@ -10,7 +10,7 @@
   }
 
   function updateLabel() {
-    toggle.textContent = currentTheme() === "dark" ? "Light" : "Dark";
+    toggle.textContent = currentTheme() === "dark" ? "Light mode" : "Dark mode";
   }
 
   toggle.addEventListener("click", function () {
